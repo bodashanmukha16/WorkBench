@@ -190,7 +190,7 @@ export default function Layout({ children }) {
               <div className="space-y-2.5 text-xs text-slate-300 font-mono">
                 <div className="flex items-center gap-2 bg-slate-900/80 p-2.5 rounded-xl border border-slate-800">
                   <i className="fas fa-phone text-emerald-400 text-xs"></i>
-                  <span>+91 98765 43210</span>
+                  <span>+91 7989705954</span>
                 </div>
                 <div className="flex items-center gap-2 bg-slate-900/80 p-2.5 rounded-xl border border-slate-800">
                   <i className="fas fa-envelope text-blue-400 text-xs"></i>
@@ -198,7 +198,7 @@ export default function Layout({ children }) {
                 </div>
                 <div className="flex items-center gap-2 bg-slate-900/80 p-2.5 rounded-xl border border-slate-800">
                   <i className="fas fa-location-dot text-indigo-400 text-xs"></i>
-                  <span className="truncate">Tirupati & Hyderabad, IN</span>
+                  <span className="truncate">Kadapa, AP</span>
                 </div>
               </div>
             </div>
